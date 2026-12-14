@@ -1,0 +1,37 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.rsuser
+*.sln.docstates
+
+# Build files
+bin/
+obj/
+Debug/
+Release/
+
+# Compiled files
+*.pdb
+*.dll
+*.exe
+
+# Logs
+*.log
+
+# Database files (never commit)
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Visual Studio cache
+.vs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+.DS_Store
